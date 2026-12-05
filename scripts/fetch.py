@@ -80,8 +80,20 @@ def fetch_stock(sym):
     return rows
 
 
+def save_fx():
+    """Dólar (USD/BRL) diário em data/fx/USDBRL.csv."""
+    try:
+        rows = fetch_stock("BRL=X")
+        if len(rows) > 100:
+            os.makedirs(os.path.join(ROOT, "data", "fx"), exist_ok=True)
+            save("fx", "USDBRL", rows)
+    except Exception as e:  # noqa: BLE001
+        print("fx falhou:", e)
+
+
 def main():
     market = sys.argv[1]
+    save_fx()
     os.makedirs(os.path.join(ROOT, "data", market), exist_ok=True)
     syms = CRYPTO if market == "crypto" else STOCKS
     ok, fail = 0, []

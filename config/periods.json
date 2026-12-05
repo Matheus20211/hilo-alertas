@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05T22:07:17+00:00",
+ "updated_utc": "2026-12-05T22:16:03+00:00",
  "rules": "P 5-60, >= 20 operacoes, resultado > 0, maior payoff",
  "previous": {
   "crypto": {

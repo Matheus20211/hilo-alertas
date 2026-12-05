@@ -18,6 +18,7 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P_MIN, P_MAX, MIN_OPS = 5, 60, 20
+MARKETS = ("crypto", "stocks", "b3")
 
 
 def load(market, sym):
@@ -95,8 +96,8 @@ def recalibrate():
             old = json.load(f)
     out = {"updated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "rules": f"P {P_MIN}-{P_MAX}, >= {MIN_OPS} operacoes, resultado > 0, maior payoff",
-           "previous": {m: {s: v["P"] for s, v in old.get(m, {}).items()} for m in ("crypto", "stocks")}}
-    for m in ("crypto", "stocks"):
+           "previous": {m: {s: v["P"] for s, v in old.get(m, {}).items()} for m in MARKETS}}
+    for m in MARKETS:
         out[m] = {}
         for s in symbols(m):
             b = best_period(load(m, s))
@@ -104,7 +105,7 @@ def recalibrate():
                 out[m][s] = b
     with open(path, "w") as f:
         json.dump(out, f, indent=1)
-    print(json.dumps({m: {s: v["P"] for s, v in out[m].items()} for m in ("crypto", "stocks")}))
+    print(json.dumps({m: {s: v["P"] for s, v in out[m].items()} for m in MARKETS}))
 
 
 def alert(market):

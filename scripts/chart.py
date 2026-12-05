@@ -71,7 +71,7 @@ def asset(market, sym, out, days=120):
     ax.plot([x[-1]], [c[-1]], "o", color=BLUE, markersize=4)
     style(ax)
     ax.legend(frameon=False, fontsize=8, loc="lower left", bbox_to_anchor=(0, 1.0), ncol=3, labelcolor=MUTED, borderaxespad=0.2)
-    ax.set_ylabel(f"{sym} (US$)", color=MUTED, fontsize=8)
+    ax.set_ylabel(f"{sym} ({'R$' if market == 'b3' else 'US$'})", color=MUTED, fontsize=8)
     fig.tight_layout()
     fig.savefig(out)
 
@@ -100,7 +100,7 @@ def compare(out, serie_csv, *bench):
             if xs:
                 ax.plot(xs, ys, color=GRAY, linewidth=1.2, linestyle=(0, (3, 2)), label="CDI")
             continue
-        m = "crypto" if b in ("BTC", "ETH", "SOL") else "stocks"
+        m = "crypto" if b in ("BTC", "ETH", "SOL") else ("b3" if b in ("BOVA11", "SMAL11", "IVVB11") else "stocks")
         rows = [r for r in hilo.load(m, b) if start <= r[0] <= end]
         if rows:
             b0 = rows[0][3]

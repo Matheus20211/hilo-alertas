@@ -22,6 +22,10 @@ STOCKS = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AVGO", "JPM"
           "MA", "UNH", "XOM", "LLY", "COST", "NFLX", "AMD", "PLTR", "KO", "PEP", "WMT",
           "DIS", "BA", "INTC", "ORCL", "CRM", "ADBE", "QCOM", "MU", "COIN", "MSTR",
           "UBER", "SHOP", "HOOD", "SPY", "QQQ", "IWM", "GLD"]
+B3 = ["PETR4", "PETR3", "VALE3", "ITUB4", "BBDC4", "BBAS3", "B3SA3", "ABEV3", "WEGE3", "RENT3",
+      "SUZB3", "PRIO3", "ELET3", "RADL3", "EQTL3", "GGBR4", "CSAN3", "LREN3", "MGLU3", "BPAC11",
+      "ITSA4", "VIVT3", "RAIL3", "EMBR3", "HAPV3", "CMIG4", "SBSP3", "TOTS3", "KLBN11", "UGPA3",
+      "CPLE6", "VBBR3", "ENEV3", "CYRE3", "AZZA3", "BOVA11", "SMAL11", "IVVB11"]
 
 
 def get_json(url, tries=4):
@@ -114,11 +118,16 @@ def main():
     save_fx()
     save_cdi()
     os.makedirs(os.path.join(ROOT, "data", market), exist_ok=True)
-    syms = CRYPTO if market == "crypto" else STOCKS
+    syms = {"crypto": CRYPTO, "stocks": STOCKS, "b3": B3}[market]
     ok, fail = 0, []
     for s in syms:
         try:
-            rows = fetch_crypto(s) if market == "crypto" else fetch_stock(s)
+            if market == "crypto":
+                rows = fetch_crypto(s)
+            elif market == "b3":
+                rows = fetch_stock(s + ".SA")
+            else:
+                rows = fetch_stock(s)
             if len(rows) < 100:
                 raise ValueError(f"poucos candles ({len(rows)})")
             save(market, s, rows)

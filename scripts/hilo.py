@@ -87,6 +87,7 @@ def symbols(market):
 
 
 def recalibrate():
+    os.makedirs(os.path.join(ROOT, "config"), exist_ok=True)
     path = os.path.join(ROOT, "config", "periods.json")
     old = {}
     if os.path.exists(path):

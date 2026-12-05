@@ -82,7 +82,8 @@ def fetch_stock(sym):
 
 def main():
     market = sys.argv[1]
-    syms, fn = (CRYPTO, fetch_crypto) if market == "crypto" else (STOCKS, fetch_stock)
+    os.makedirs(os.path.join(ROOT, "data", market), exist_ok=True)
+    syms = CRYPTO if market == "crypto" else STOCKS
     ok, fail = 0, []
     for s in syms:
         try:

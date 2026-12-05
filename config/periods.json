@@ -1,0 +1,552 @@
+{
+ "updated_utc": "2026-12-05T21:45:34+00:00",
+ "rules": "P 5-60, >= 20 operacoes, resultado > 0, maior payoff",
+ "previous": {
+  "crypto": {},
+  "stocks": {}
+ },
+ "crypto": {
+  "AAVE": {
+   "P": 58,
+   "payoff": 5.883,
+   "ops": 62,
+   "acc": 30.6,
+   "ret_pct": 192.4,
+   "avg_win": 66.68,
+   "avg_loss": -11.34
+  },
+  "ADA": {
+   "P": 41,
+   "payoff": 5.361,
+   "ops": 105,
+   "acc": 35.2,
+   "ret_pct": 2262.1,
+   "avg_win": 57.97,
+   "avg_loss": -10.81
+  },
+  "APT": {
+   "P": 57,
+   "payoff": 4.021,
+   "ops": 40,
+   "acc": 27.5,
+   "ret_pct": 49.9,
+   "avg_win": 47.18,
+   "avg_loss": -11.73
+  },
+  "ARB": {
+   "P": 41,
+   "payoff": 4.1,
+   "ops": 37,
+   "acc": 35.1,
+   "ret_pct": 465.2,
+   "avg_win": 44.16,
+   "avg_loss": -10.77
+  },
+  "ATOM": {
+   "P": 36,
+   "payoff": 3.67,
+   "ops": 99,
+   "acc": 29.3,
+   "ret_pct": 48.6,
+   "avg_win": 38.67,
+   "avg_loss": -10.54
+  },
+  "AVAX": {
+   "P": 48,
+   "payoff": 8.978,
+   "ops": 60,
+   "acc": 31.7,
+   "ret_pct": 4588.5,
+   "avg_win": 95.47,
+   "avg_loss": -10.63
+  },
+  "BCH": {
+   "P": 13,
+   "payoff": 2.764,
+   "ops": 164,
+   "acc": 32.9,
+   "ret_pct": 68.7,
+   "avg_win": 21.49,
+   "avg_loss": -7.77
+  },
+  "BNB": {
+   "P": 39,
+   "payoff": 12.605,
+   "ops": 115,
+   "acc": 31.3,
+   "ret_pct": 50098.3,
+   "avg_win": 84.01,
+   "avg_loss": -6.66
+  },
+  "BTC": {
+   "P": 39,
+   "payoff": 6.037,
+   "ops": 104,
+   "acc": 33.7,
+   "ret_pct": 7727.1,
+   "avg_win": 39.82,
+   "avg_loss": -6.6
+  },
+  "DOGE": {
+   "P": 56,
+   "payoff": 49.782,
+   "ops": 58,
+   "acc": 41.4,
+   "ret_pct": 49121.6,
+   "avg_win": 516.12,
+   "avg_loss": -10.37
+  },
+  "DOT": {
+   "P": 60,
+   "payoff": 4.73,
+   "ops": 55,
+   "acc": 36.4,
+   "ret_pct": 447.6,
+   "avg_win": 60.99,
+   "avg_loss": -12.89
+  },
+  "ETC": {
+   "P": 60,
+   "payoff": 5.923,
+   "ops": 72,
+   "acc": 37.5,
+   "ret_pct": 3457.9,
+   "avg_win": 52.77,
+   "avg_loss": -8.91
+  },
+  "ETH": {
+   "P": 46,
+   "payoff": 4.12,
+   "ops": 96,
+   "acc": 35.4,
+   "ret_pct": 3493.2,
+   "avg_win": 39.77,
+   "avg_loss": -9.65
+  },
+  "FET": {
+   "P": 45,
+   "payoff": 9.607,
+   "ops": 76,
+   "acc": 31.6,
+   "ret_pct": 81617.4,
+   "avg_win": 115.93,
+   "avg_loss": -12.07
+  },
+  "HBAR": {
+   "P": 52,
+   "payoff": 5.57,
+   "ops": 63,
+   "acc": 34.9,
+   "ret_pct": 1407.3,
+   "avg_win": 77.36,
+   "avg_loss": -13.89
+  },
+  "INJ": {
+   "P": 37,
+   "payoff": 7.312,
+   "ops": 81,
+   "acc": 27.2,
+   "ret_pct": 81.1,
+   "avg_win": 102.06,
+   "avg_loss": -13.96
+  },
+  "LINK": {
+   "P": 41,
+   "payoff": 4.005,
+   "ops": 89,
+   "acc": 34.8,
+   "ret_pct": 568.7,
+   "avg_win": 43.34,
+   "avg_loss": -10.82
+  },
+  "LTC": {
+   "P": 60,
+   "payoff": 3.492,
+   "ops": 81,
+   "acc": 30.9,
+   "ret_pct": 7.0,
+   "avg_win": 38.79,
+   "avg_loss": -11.11
+  },
+  "NEAR": {
+   "P": 47,
+   "payoff": 5.227,
+   "ops": 56,
+   "acc": 37.5,
+   "ret_pct": 3084.8,
+   "avg_win": 69.49,
+   "avg_loss": -13.29
+  },
+  "OP": {
+   "P": 42,
+   "payoff": 2.67,
+   "ops": 48,
+   "acc": 39.6,
+   "ret_pct": 149.0,
+   "avg_win": 32.9,
+   "avg_loss": -12.32
+  },
+  "PEPE": {
+   "P": 36,
+   "payoff": 5.129,
+   "ops": 40,
+   "acc": 37.5,
+   "ret_pct": 980.9,
+   "avg_win": 60.08,
+   "avg_loss": -11.71
+  },
+  "RENDER": {
+   "P": 29,
+   "payoff": 2.776,
+   "ops": 34,
+   "acc": 32.4,
+   "ret_pct": 17.8,
+   "avg_win": 27.3,
+   "avg_loss": -9.84
+  },
+  "SHIB": {
+   "P": 57,
+   "payoff": 4.542,
+   "ops": 54,
+   "acc": 33.3,
+   "ret_pct": 292.7,
+   "avg_win": 51.54,
+   "avg_loss": -11.35
+  },
+  "SOL": {
+   "P": 38,
+   "payoff": 12.931,
+   "ops": 65,
+   "acc": 36.9,
+   "ret_pct": 54985.4,
+   "avg_win": 132.3,
+   "avg_loss": -10.23
+  },
+  "SUI": {
+   "P": 43,
+   "payoff": 9.616,
+   "ops": 34,
+   "acc": 29.4,
+   "ret_pct": 1324.9,
+   "avg_win": 86.32,
+   "avg_loss": -8.98
+  },
+  "TON": {
+   "P": 29,
+   "payoff": 2.718,
+   "ops": 23,
+   "acc": 39.1,
+   "ret_pct": 56.0,
+   "avg_win": 18.46,
+   "avg_loss": -6.79
+  },
+  "TRX": {
+   "P": 37,
+   "payoff": 3.639,
+   "ops": 106,
+   "acc": 29.2,
+   "ret_pct": 46.5,
+   "avg_win": 29.17,
+   "avg_loss": -8.02
+  },
+  "UNI": {
+   "P": 48,
+   "payoff": 4.726,
+   "ops": 52,
+   "acc": 50.0,
+   "ret_pct": 4656.1,
+   "avg_win": 55.77,
+   "avg_loss": -11.8
+  },
+  "XLM": {
+   "P": 60,
+   "payoff": 3.91,
+   "ops": 87,
+   "acc": 28.7,
+   "ret_pct": 20.6,
+   "avg_win": 39.03,
+   "avg_loss": -9.98
+  }
+ },
+ "stocks": {
+  "AAPL": {
+   "P": 30,
+   "payoff": 3.631,
+   "ops": 96,
+   "acc": 33.3,
+   "ret_pct": 307.5,
+   "avg_win": 13.76,
+   "avg_loss": -3.79
+  },
+  "ADBE": {
+   "P": 24,
+   "payoff": 2.258,
+   "ops": 125,
+   "acc": 33.6,
+   "ret_pct": 4.3,
+   "avg_win": 10.23,
+   "avg_loss": -4.53
+  },
+  "AMD": {
+   "P": 37,
+   "payoff": 3.256,
+   "ops": 107,
+   "acc": 33.6,
+   "ret_pct": 247.5,
+   "avg_win": 22.57,
+   "avg_loss": -6.93
+  },
+  "AMZN": {
+   "P": 47,
+   "payoff": 4.448,
+   "ops": 96,
+   "acc": 20.8,
+   "ret_pct": 2.1,
+   "avg_win": 17.65,
+   "avg_loss": -3.97
+  },
+  "BA": {
+   "P": 43,
+   "payoff": 3.622,
+   "ops": 95,
+   "acc": 29.5,
+   "ret_pct": 118.1,
+   "avg_win": 15.08,
+   "avg_loss": -4.16
+  },
+  "COIN": {
+   "P": 21,
+   "payoff": 2.654,
+   "ops": 78,
+   "acc": 33.3,
+   "ret_pct": 13.8,
+   "avg_win": 26.08,
+   "avg_loss": -9.82
+  },
+  "COST": {
+   "P": 59,
+   "payoff": 3.548,
+   "ops": 84,
+   "acc": 25.0,
+   "ret_pct": 11.1,
+   "avg_win": 9.88,
+   "avg_loss": -2.79
+  },
+  "CRM": {
+   "P": 60,
+   "payoff": 3.532,
+   "ops": 75,
+   "acc": 29.3,
+   "ret_pct": 94.2,
+   "avg_win": 15.16,
+   "avg_loss": -4.29
+  },
+  "DIS": {
+   "P": 29,
+   "payoff": 2.766,
+   "ops": 120,
+   "acc": 31.7,
+   "ret_pct": 52.9,
+   "avg_win": 9.33,
+   "avg_loss": -3.37
+  },
+  "GLD": {
+   "P": 55,
+   "payoff": 5.198,
+   "ops": 104,
+   "acc": 23.1,
+   "ret_pct": 68.6,
+   "avg_win": 7.92,
+   "avg_loss": -1.52
+  },
+  "GOOGL": {
+   "P": 55,
+   "payoff": 3.993,
+   "ops": 77,
+   "acc": 31.2,
+   "ret_pct": 167.9,
+   "avg_win": 14.91,
+   "avg_loss": -3.73
+  },
+  "HOOD": {
+   "P": 47,
+   "payoff": 4.341,
+   "ops": 37,
+   "acc": 35.1,
+   "ret_pct": 318.3,
+   "avg_win": 39.21,
+   "avg_loss": -9.03
+  },
+  "INTC": {
+   "P": 41,
+   "payoff": 3.47,
+   "ops": 109,
+   "acc": 26.6,
+   "ret_pct": 2.3,
+   "avg_win": 16.29,
+   "avg_loss": -4.69
+  },
+  "IWM": {
+   "P": 18,
+   "payoff": 1.945,
+   "ops": 166,
+   "acc": 36.7,
+   "ret_pct": 16.5,
+   "avg_win": 4.71,
+   "avg_loss": -2.42
+  },
+  "JPM": {
+   "P": 45,
+   "payoff": 3.047,
+   "ops": 91,
+   "acc": 27.5,
+   "ret_pct": 5.1,
+   "avg_win": 9.77,
+   "avg_loss": -3.21
+  },
+  "LLY": {
+   "P": 25,
+   "payoff": 2.948,
+   "ops": 128,
+   "acc": 28.1,
+   "ret_pct": 7.0,
+   "avg_win": 11.06,
+   "avg_loss": -3.75
+  },
+  "META": {
+   "P": 56,
+   "payoff": 5.011,
+   "ops": 79,
+   "acc": 25.3,
+   "ret_pct": 156.5,
+   "avg_win": 23.43,
+   "avg_loss": -4.68
+  },
+  "MSFT": {
+   "P": 59,
+   "payoff": 2.932,
+   "ops": 73,
+   "acc": 28.8,
+   "ret_pct": 14.7,
+   "avg_win": 12.39,
+   "avg_loss": -4.22
+  },
+  "MSTR": {
+   "P": 25,
+   "payoff": 5.184,
+   "ops": 115,
+   "acc": 29.6,
+   "ret_pct": 522.7,
+   "avg_win": 37.89,
+   "avg_loss": -7.31
+  },
+  "MU": {
+   "P": 46,
+   "payoff": 5.295,
+   "ops": 103,
+   "acc": 23.3,
+   "ret_pct": 97.4,
+   "avg_win": 30.62,
+   "avg_loss": -5.78
+  },
+  "NFLX": {
+   "P": 57,
+   "payoff": 3.802,
+   "ops": 71,
+   "acc": 26.8,
+   "ret_pct": 59.4,
+   "avg_win": 23.92,
+   "avg_loss": -6.29
+  },
+  "NVDA": {
+   "P": 60,
+   "payoff": 5.282,
+   "ops": 93,
+   "acc": 21.5,
+   "ret_pct": 24.1,
+   "avg_win": 35.63,
+   "avg_loss": -6.75
+  },
+  "ORCL": {
+   "P": 20,
+   "payoff": 2.632,
+   "ops": 153,
+   "acc": 32.7,
+   "ret_pct": 56.9,
+   "avg_win": 9.37,
+   "avg_loss": -3.56
+  },
+  "PEP": {
+   "P": 43,
+   "payoff": 2.303,
+   "ops": 92,
+   "acc": 31.5,
+   "ret_pct": 0.8,
+   "avg_win": 4.96,
+   "avg_loss": -2.15
+  },
+  "PLTR": {
+   "P": 7,
+   "payoff": 2.5,
+   "ops": 143,
+   "acc": 36.4,
+   "ret_pct": 130.1,
+   "avg_win": 16.68,
+   "avg_loss": -6.67
+  },
+  "QCOM": {
+   "P": 54,
+   "payoff": 3.392,
+   "ops": 79,
+   "acc": 31.6,
+   "ret_pct": 134.2,
+   "avg_win": 15.84,
+   "avg_loss": -4.67
+  },
+  "QQQ": {
+   "P": 46,
+   "payoff": 3.702,
+   "ops": 85,
+   "acc": 30.6,
+   "ret_pct": 115.6,
+   "avg_win": 9.69,
+   "avg_loss": -2.62
+  },
+  "SHOP": {
+   "P": 57,
+   "payoff": 4.505,
+   "ops": 83,
+   "acc": 24.1,
+   "ret_pct": 23.5,
+   "avg_win": 34.96,
+   "avg_loss": -7.76
+  },
+  "SPY": {
+   "P": 52,
+   "payoff": 2.923,
+   "ops": 93,
+   "acc": 28.0,
+   "ret_pct": 9.9,
+   "avg_win": 5.84,
+   "avg_loss": -2.0
+  },
+  "TSLA": {
+   "P": 46,
+   "payoff": 4.184,
+   "ops": 94,
+   "acc": 27.7,
+   "ret_pct": 108.5,
+   "avg_win": 30.65,
+   "avg_loss": -7.32
+  },
+  "XOM": {
+   "P": 53,
+   "payoff": 3.202,
+   "ops": 81,
+   "acc": 30.9,
+   "ret_pct": 54.6,
+   "avg_win": 10.44,
+   "avg_loss": -3.26
+  }
+ }
+}

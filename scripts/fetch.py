@@ -91,9 +91,28 @@ def save_fx():
         print("fx falhou:", e)
 
 
+def save_cdi():
+    """CDI diário (% ao dia) do Banco Central (SGS série 12) em data/fx/CDI.csv."""
+    try:
+        j = get_json("https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados/ultimos/500?formato=json")
+        rows = []
+        for r in j:
+            dd, mm, yy = r["data"].split("/")
+            rows.append([f"{yy}-{mm}-{dd}", r["valor"]])
+        if len(rows) > 100:
+            os.makedirs(os.path.join(ROOT, "data", "fx"), exist_ok=True)
+            with open(os.path.join(ROOT, "data", "fx", "CDI.csv"), "w", newline="") as f:
+                w = csv.writer(f)
+                w.writerow(["date", "value"])
+                w.writerows(rows)
+    except Exception as e:  # noqa: BLE001
+        print("cdi falhou:", e)
+
+
 def main():
     market = sys.argv[1]
     save_fx()
+    save_cdi()
     os.makedirs(os.path.join(ROOT, "data", market), exist_ok=True)
     syms = CRYPTO if market == "crypto" else STOCKS
     ok, fail = 0, []

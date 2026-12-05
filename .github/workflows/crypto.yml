@@ -1,0 +1,27 @@
+name: Dados cripto (Binance)
+on:
+  schedule:
+    - cron: '1 0 * * *'   # 21:01 Brasília, logo após o fechamento do candle diário
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/fetch.py crypto
+      - name: Salvar no repositório
+        run: |
+          git config user.name "hilo-bot"
+          git config user.email "hilo-bot@users.noreply.github.com"
+          git add -A data config
+          git diff --cached --quiet && echo "sem mudanças" && exit 0
+          git commit -m "dados cripto $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

@@ -1,0 +1,10 @@
+{
+ "market": "b3",
+ "updated_utc": "2026-12-05T22:38:41+00:00",
+ "ok": 35,
+ "failed": [
+  "ELET3: HTTP Error 404: Not Found",
+  "EMBR3: HTTP Error 404: Not Found",
+  "CPLE6: HTTP Error 404: Not Found"
+ ]
+}

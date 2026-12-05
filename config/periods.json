@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05T22:24:28+00:00",
+ "updated_utc": "2026-12-05T22:38:41+00:00",
  "rules": "P 5-60, >= 20 operacoes, resultado > 0, maior payoff",
  "previous": {
   "crypto": {
@@ -612,5 +612,276 @@
    "avg_loss": -3.26
   }
  },
- "b3": {}
+ "b3": {
+  "ABEV3": {
+   "P": 25,
+   "payoff": 2.091,
+   "ops": 107,
+   "acc": 39.3,
+   "ret_pct": 73.8,
+   "avg_win": 7.33,
+   "avg_loss": -3.51
+  },
+  "AZZA3": {
+   "P": 43,
+   "payoff": 2.862,
+   "ops": 98,
+   "acc": 29.6,
+   "ret_pct": 17.3,
+   "avg_win": 15.89,
+   "avg_loss": -5.55
+  },
+  "B3SA3": {
+   "P": 53,
+   "payoff": 2.823,
+   "ops": 59,
+   "acc": 45.8,
+   "ret_pct": 470.2,
+   "avg_win": 13.73,
+   "avg_loss": -4.86
+  },
+  "BBAS3": {
+   "P": 38,
+   "payoff": 3.15,
+   "ops": 96,
+   "acc": 30.2,
+   "ret_pct": 73.8,
+   "avg_win": 13.72,
+   "avg_loss": -4.35
+  },
+  "BBDC4": {
+   "P": 40,
+   "payoff": 3.147,
+   "ops": 89,
+   "acc": 31.5,
+   "ret_pct": 105.0,
+   "avg_win": 12.92,
+   "avg_loss": -4.11
+  },
+  "BOVA11": {
+   "P": 31,
+   "payoff": 3.272,
+   "ops": 111,
+   "acc": 29.7,
+   "ret_pct": 69.7,
+   "avg_win": 8.07,
+   "avg_loss": -2.47
+  },
+  "BPAC11": {
+   "P": 49,
+   "payoff": 5.36,
+   "ops": 70,
+   "acc": 30.0,
+   "ret_pct": 628.7,
+   "avg_win": 28.74,
+   "avg_loss": -5.36
+  },
+  "CMIG4": {
+   "P": 12,
+   "payoff": 2.359,
+   "ops": 194,
+   "acc": 33.5,
+   "ret_pct": 21.8,
+   "avg_win": 8.35,
+   "avg_loss": -3.54
+  },
+  "CSAN3": {
+   "P": 9,
+   "payoff": 1.957,
+   "ops": 214,
+   "acc": 36.9,
+   "ret_pct": 21.8,
+   "avg_win": 8.33,
+   "avg_loss": -4.26
+  },
+  "CYRE3": {
+   "P": 40,
+   "payoff": 3.694,
+   "ops": 83,
+   "acc": 34.9,
+   "ret_pct": 652.3,
+   "avg_win": 19.76,
+   "avg_loss": -5.35
+  },
+  "EQTL3": {
+   "P": 58,
+   "payoff": 3.074,
+   "ops": 67,
+   "acc": 32.8,
+   "ret_pct": 77.7,
+   "avg_win": 10.88,
+   "avg_loss": -3.54
+  },
+  "GGBR4": {
+   "P": 16,
+   "payoff": 2.496,
+   "ops": 160,
+   "acc": 31.9,
+   "ret_pct": 8.8,
+   "avg_win": 10.73,
+   "avg_loss": -4.3
+  },
+  "ITSA4": {
+   "P": 43,
+   "payoff": 3.0,
+   "ops": 95,
+   "acc": 29.5,
+   "ret_pct": 39.5,
+   "avg_win": 10.16,
+   "avg_loss": -3.39
+  },
+  "ITUB4": {
+   "P": 49,
+   "payoff": 2.745,
+   "ops": 79,
+   "acc": 35.4,
+   "ret_pct": 110.9,
+   "avg_win": 10.83,
+   "avg_loss": -3.95
+  },
+  "IVVB11": {
+   "P": 60,
+   "payoff": 4.052,
+   "ops": 61,
+   "acc": 31.1,
+   "ret_pct": 123.9,
+   "avg_win": 12.87,
+   "avg_loss": -3.18
+  },
+  "KLBN11": {
+   "P": 29,
+   "payoff": 2.0,
+   "ops": 98,
+   "acc": 35.7,
+   "ret_pct": 4.0,
+   "avg_win": 7.96,
+   "avg_loss": -3.98
+  },
+  "LREN3": {
+   "P": 26,
+   "payoff": 2.852,
+   "ops": 115,
+   "acc": 29.6,
+   "ret_pct": 15.8,
+   "avg_win": 14.64,
+   "avg_loss": -5.13
+  },
+  "MGLU3": {
+   "P": 57,
+   "payoff": 5.885,
+   "ops": 80,
+   "acc": 23.8,
+   "ret_pct": 75.8,
+   "avg_win": 54.26,
+   "avg_loss": -9.22
+  },
+  "PETR3": {
+   "P": 46,
+   "payoff": 3.435,
+   "ops": 100,
+   "acc": 26.0,
+   "ret_pct": 18.6,
+   "avg_win": 14.57,
+   "avg_loss": -4.24
+  },
+  "PETR4": {
+   "P": 38,
+   "payoff": 2.989,
+   "ops": 103,
+   "acc": 28.2,
+   "ret_pct": 7.2,
+   "avg_win": 13.23,
+   "avg_loss": -4.42
+  },
+  "PRIO3": {
+   "P": 39,
+   "payoff": 7.276,
+   "ops": 89,
+   "acc": 27.0,
+   "ret_pct": 2858.6,
+   "avg_win": 39.92,
+   "avg_loss": -5.49
+  },
+  "RAIL3": {
+   "P": 6,
+   "payoff": 1.975,
+   "ops": 237,
+   "acc": 36.3,
+   "ret_pct": 10.2,
+   "avg_win": 7.1,
+   "avg_loss": -3.6
+  },
+  "RENT3": {
+   "P": 37,
+   "payoff": 3.589,
+   "ops": 91,
+   "acc": 27.5,
+   "ret_pct": 64.0,
+   "avg_win": 20.24,
+   "avg_loss": -5.64
+  },
+  "SBSP3": {
+   "P": 42,
+   "payoff": 2.958,
+   "ops": 83,
+   "acc": 32.5,
+   "ret_pct": 95.7,
+   "avg_win": 14.57,
+   "avg_loss": -4.92
+  },
+  "SMAL11": {
+   "P": 28,
+   "payoff": 3.21,
+   "ops": 120,
+   "acc": 29.2,
+   "ret_pct": 65.5,
+   "avg_win": 9.94,
+   "avg_loss": -3.1
+  },
+  "SUZB3": {
+   "P": 27,
+   "payoff": 3.057,
+   "ops": 104,
+   "acc": 33.7,
+   "ret_pct": 135.6,
+   "avg_win": 13.54,
+   "avg_loss": -4.43
+  },
+  "TOTS3": {
+   "P": 60,
+   "payoff": 3.975,
+   "ops": 77,
+   "acc": 23.4,
+   "ret_pct": 3.4,
+   "avg_win": 19.45,
+   "avg_loss": -4.89
+  },
+  "VALE3": {
+   "P": 39,
+   "payoff": 3.468,
+   "ops": 99,
+   "acc": 28.3,
+   "ret_pct": 77.2,
+   "avg_win": 14.6,
+   "avg_loss": -4.21
+  },
+  "VBBR3": {
+   "P": 51,
+   "payoff": 2.99,
+   "ops": 65,
+   "acc": 30.8,
+   "ret_pct": 45.9,
+   "avg_win": 16.07,
+   "avg_loss": -5.38
+  },
+  "WEGE3": {
+   "P": 46,
+   "payoff": 3.384,
+   "ops": 87,
+   "acc": 31.0,
+   "ret_pct": 111.5,
+   "avg_win": 13.99,
+   "avg_loss": -4.13
+  }
+ }
 }

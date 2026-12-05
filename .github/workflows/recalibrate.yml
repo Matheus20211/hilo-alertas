@@ -21,6 +21,7 @@ jobs:
           python-version: "3.12"
       - run: python scripts/fetch.py crypto
       - run: python scripts/fetch.py stocks
+      - run: python scripts/fetch.py b3
       - run: python scripts/hilo.py recalibrate
       - name: Salvar no repositório
         run: |

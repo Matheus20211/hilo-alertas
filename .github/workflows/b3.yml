@@ -1,7 +1,7 @@
 name: Dados ações B3 (Yahoo)
 on:
   schedule:
-    - cron: '40 18 * * 1-5'   # 15h40 Brasília: preço intradiário para o alerta das 16h
+    - cron: '10 19 * * 1-5'   # 16h10 Brasília: preço intradiário para o alerta das 16h30
     - cron: '10 22 * * 1-5'   # 19h10 Brasília: fechamento definitivo
   workflow_dispatch:
 permissions:

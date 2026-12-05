@@ -131,10 +131,15 @@ def alert(market):
         if cur != prv and prv:
             flips.append(item)
         near.append(item)
+    latest = max(last_dates) if last_dates else None
+    stale = sorted({x["sym"] for x in near if x["date"] != latest})
+    flips = [x for x in flips if x["date"] == latest]
+    near = [x for x in near if x["date"] == latest]
+    last_dates = {latest} if latest else set()
     near.sort(key=lambda x: x["dist_pct"])
     flips.sort(key=lambda x: (x["state"] != "COMPRA", x["sym"]))
     print(json.dumps({"market": market, "last_candle_dates": sorted(last_dates),
-                      "flips": flips, "nearest": near[:5], "all": near}, indent=1))
+                      "stale_ignored": stale, "flips": flips, "nearest": near[:5], "all": near}, indent=1))
 
 
 if __name__ == "__main__":
